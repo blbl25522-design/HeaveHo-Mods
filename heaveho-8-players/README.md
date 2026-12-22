@@ -1,3 +1,39 @@
+# Heave Ho 8 Players
+
+A mod for Heave Ho (the first game) that raises local players from 4 to 8 and grows the finish zone with the player count.
+
+## Install
+1. Install BepInEx 5 (win x64) into the game folder.
+2. Copy `HeaveHo8Players.dll` to `Heave Ho\BepInEx\plugins\`.
+
+## Settings
+After the first launch, `BepInEx\config\heaveho.eightplayers.cfg` is created:
+- `MaxPlayers`: 4 to 8, default 8.
+- `ScaleFinishLine`: grow the finish zone (true or false).
+
+## What it does
+- Adds 4 more players to the Rewired controller setup. The keyboard stays player 4.
+- The character select screen shows 8 slots in two rows.
+- Story runs made for 3-4 players accept up to 8.
+- Every player gets a balloon at the finish, and the finish zone grows by (players / 4). With 8 players it is twice as wide and tall; it grows upward because players pile on top of each other.
+- With more than 4 players the tutorial is skipped.
+- Versus and minigames stay at 4 players.
+
+## Uninstall
+Delete `HeaveHo8Players.dll` from the `plugins` folder.
+
+## Build from source
+```
+GAME="D:/SteamLibrary/steamapps/common/Heave Ho" sh build.sh
+```
+Needs BepInEx 5 installed in the game folder.
+
+Made with the help of AI (Claude). Contains no game files.
+
+---
+
+<div dir="rtl">
+
 # Heave Ho – 8 لاعبين
 
 مود لـ Heave Ho (الجزء الأول) يرفع عدد اللاعبين المحليين من 4 إلى 8، ويكبّر منطقة خط النهاية حسب عدد اللاعبين.
@@ -28,3 +64,5 @@
 GAME="D:/SteamLibrary/steamapps/common/Heave Ho" sh build.sh
 ```
 يحتاج BepInEx 5 مثبتاً في مجلد اللعبة.
+
+</div>
