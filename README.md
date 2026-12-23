@@ -5,7 +5,7 @@ Mods for **Heave Ho** (the first game, Steam version). They run on BepInEx 5.
 | Mod | What it does |
 |---|---|
 | [Arabic translation](heaveho-arabic) | Translates all game text into Arabic, with joined letters and right-to-left layout. |
-| [8 Players](heaveho-8-players) | Raises story mode to 8 local players and widens the finish line to fit everyone. |
+| [8 Players](heaveho-8-players) | 8 local players in story and Versus, a wider finish line, every costume unlocked, and a free costume pick in Versus. |
 
 ## Install
 1. Install [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) (win x64) into the game folder, then run the game once and close it.
@@ -27,7 +27,7 @@ Made with the help of AI (Claude). Contains no game files.
 | المود | ماذا يفعل |
 |---|---|
 | [تعريب](heaveho-arabic) | يعرّب كل نصوص اللعبة: الحروف موصولة، والنص من اليمين لليسار. |
-| [8 لاعبين](heaveho-8-players) | يرفع عدد اللاعبين في وضع القصة إلى 8، ويكبّر خط النهاية تلقائياً حسب عدد اللاعبين. |
+| [8 لاعبين](heaveho-8-players) | 8 لاعبين في القصة و Versus، خط نهاية أوسع، كل الأزياء مفتوحة، واختيار حر للزي في Versus. |
 
 ## التثبيت
 1. ثبّت [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) (نسخة win x64) في مجلد اللعبة، ثم شغّل اللعبة مرة واحدة وأغلقها.
